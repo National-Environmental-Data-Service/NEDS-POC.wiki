@@ -1,8 +1,8 @@
-# In-Scope
+# Scope
 Content to be added
+## In-scope
+## Out-of-scope
 
-# Out-of-scope
-Content to be added
 
 # The POC Process
 Content to be added# 
