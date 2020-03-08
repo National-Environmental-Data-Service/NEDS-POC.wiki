@@ -6,6 +6,9 @@ Content to be added
 
 # The POC Process
 Content to be added# 
+## Activities
+## Roles
+
 
 # Assumptions and risks
 Content to be added
